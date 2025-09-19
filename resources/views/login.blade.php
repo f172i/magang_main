@@ -62,6 +62,8 @@
 								<input class="form-control form-control-lg form-control-solid" type="password" name="password" id="password" autocomplete="off" />
 								<!--end::Input-->
 							</div>
+							<!--begin::Input group - CAPTCHA temporarily disabled due to missing GD extension-->
+							<!--
 							<div class="row mb-10">
 								<div class="col-md-6" style="padding-top: 5px;">
 									<span id="captcha">{!! captcha_img('mini') !!}</span>
@@ -71,6 +73,7 @@
 									<input type="text" class="form-control" id="captcha-input" name="captcha" style="width:170px;" placeholder="input kode keamanan" />
 								</div>
 							</div>
+							-->
 							<div class="text-center">
 								<!--begin::Submit button-->
 								<button type="submit" id="kt_sign_in_submit" class="btn btn-lg btn-primary w-100 mb-5">
@@ -128,8 +131,8 @@
 									data: {
 										_token: "{{ csrf_token() }}",
 										email: email,
-										password: password,
-										captcha: $('#captcha-input').val()
+										password: password
+										// captcha: $('#captcha-input').val() // Temporarily disabled
 									},
 									success: function (data) {
 										if (data.status=='success') {
@@ -149,14 +152,14 @@
 												}
 												})
 										} else {
-											refresh_captcha()
+											// refresh_captcha() // Temporarily disabled
 											Swal.fire({
 											text:data.msg,
 											icon:"error",buttonsStyling:!1,confirmButtonText:"Ok",customClass:{confirmButton:"btn btn-primary"}
 										})
 										}
 									}, error: function () {
-										refresh_captcha()
+										// refresh_captcha() // Temporarily disabled
 										Swal.fire({
 											text:"Username atau password yang anda masukan tidak sesuai, Silahkan coba lagi !",
 											icon:"error",buttonsStyling:!1,confirmButtonText:"Ok",customClass:{confirmButton:"btn btn-primary"}

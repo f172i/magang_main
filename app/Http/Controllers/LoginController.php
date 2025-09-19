@@ -25,7 +25,7 @@ class LoginController extends Controller
         $validator = Validator::make($request->all(), [
             'email' => 'required',
             'password' => 'required',
-            'captcha' => 'captcha|required'
+            // 'captcha' => 'captcha|required' // Temporarily disabled due to missing GD extension
         ])->stopOnFirstFailure(true);
         if ($validator->fails()) {
             return response()->json(['status' => 'failed', 'errors' => $validator->errors()->all(), 'msg' => 'Gagal Login. Cek kembali data anda', 'item' => '2']);

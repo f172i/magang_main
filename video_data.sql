@@ -1,0 +1,4 @@
+INSERT INTO video (id_video, judul_video, thumbnail_video, link_youtube_video, publish_video, created_at, updated_at, deleted_at) VALUES 
+('656a70da-7452-488d-89dd-4943b2916ea4', 'PODCAST JDIH JATENG EPISODE 2 "Sinau Nang Biro Hukum"', 'mq2.jpg', 'https://www.youtube.com/watch?v=sWIgfqiJap8', '1', '2023-03-27 02:47:29', '2023-04-17 04:45:50', NULL),
+('737075d1-136f-4cef-b364-a279001e41ec', 'PODCAST JDIH JATENG EPISODE 1 "Perda Perlindungan Anak"', 'mq1.jpg', 'https://www.youtube.com/watch?v=Vj_Mz23lJfg', '1', '2023-03-27 02:45:52', '2023-04-17 04:46:27', NULL),
+('b5a12ddf-f352-4579-b179-38d52dd76c33', 'PODCAST JDIH JATENG EPS 3 "JDIH dan Layanan Hukum Terintegrasi untuk Biro Hukum yang semakin Ngayemi lan Nglayani"', 'mq2.jpeg', 'https://www.youtube.com/watch?v=0Sxb_2bthkk', '1', '2023-04-17 04:44:13', '2023-04-17 05:02:29', NULL);
